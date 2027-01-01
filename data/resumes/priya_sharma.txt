@@ -1,0 +1,18 @@
+Priya Sharma
+Email: priya.sharma@example.com | Phone: +91 98765 43210
+
+Technical Skills
+Python, Machine Learning, NLP, Scikit-learn, Pandas, NumPy, Flask, SQL, Git, REST APIs
+
+Experience
+Machine Learning Engineer, Example Analytics (2023 - Present)
+Built text classification models and Flask APIs.
+
+Education
+B.Tech in Computer Science, 2023
+
+Projects
+Sentiment analysis service using NLP and scikit-learn
+
+Certifications
+Machine Learning course certificate
