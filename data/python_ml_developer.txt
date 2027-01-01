@@ -1,5 +1,0 @@
-Job Title: Python Machine Learning Developer
-We need a developer to build NLP and machine learning services.
-Required skills: Python, Machine Learning, NLP, Scikit-learn, Pandas, Flask, SQL, Git, Docker.
-Responsibilities: build REST APIs, train text classification models and analyse data.
-Qualification: B.Tech or MCA. Experience: 2+ years.
