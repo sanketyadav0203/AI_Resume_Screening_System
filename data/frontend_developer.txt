@@ -1,0 +1,4 @@
+Job Title: Frontend Developer
+Required skills: JavaScript, TypeScript, React, HTML, CSS, Git, Figma.
+Build responsive web interfaces and work with REST API teams.
+Qualification: Bachelor's degree. Experience: 1+ years.
