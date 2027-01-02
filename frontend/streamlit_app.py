@@ -15,6 +15,25 @@ from utils.helpers import safe_cell  # noqa: E402
 API = "http://127.0.0.1:5000/api/screen"
 
 st.set_page_config(page_title="Resume Screening", page_icon="📄", layout="wide")
+st.set_page_config(page_title="Resume Screening", page_icon="📄", layout="wide")
+
+import threading
+import time
+from backend.flask_app import app as flask_app
+
+@st.cache_resource
+def start_api():
+    try:
+        requests.get("http://127.0.0.1:5000/api/health", timeout=1)
+    except requests.RequestException:
+        threading.Thread(target=flask_app.run, daemon=True,
+                         kwargs={"host": "127.0.0.1", "port": 5000}).start()
+        time.sleep(1)
+
+start_api()
+
+st.title("AI Resume Screening")
+st.write("Add a job description and resumes to get a ranked shortlist.")
 st.title("AI Resume Screening")
 st.write("Add a job description and resumes to get a ranked shortlist.")
 
